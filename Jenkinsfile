@@ -14,9 +14,6 @@ pipeline {
                 echo "Perform integration tests to test how different software components work together"
                 echo "Example tool: Jest for JavaScript"
                 echo "https://jestjs.io/"
-                emailext body: 'SIT753 Task 6.1C unit and integration tests complete',
-                    subject: 'SIT753 Task 6.1C Unit Stage',
-                    to: 's226105446@deakin.edu.au'
             }
         }
         stage('Code Analysis') {
@@ -30,9 +27,7 @@ pipeline {
             steps {
                 echo "Check the code for known security vulnerabilities"
                 echo "Example tool: Trivy for various languages (including Ruby, Python, Java, and C/C++"
-                 emailext body: 'SIT753 Task 6.1C security scan complete',
-                    subject: 'SIT753 Task 6.1C Security Scan Stage',
-                    to: 's226105446@deakin.edu.au'
+                echo "https://trivy.dev/"
             }
         }
         stage('Deploy to Staging') {
